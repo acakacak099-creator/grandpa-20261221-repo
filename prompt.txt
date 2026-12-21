@@ -1,0 +1,1 @@
+Build a program that writes ONE funny line (at most 200 characters): the funniest text a grandpa would send, in a believable grandfather voice with warmth and a twist. One line only, English. Output: /output/entry.txt.
